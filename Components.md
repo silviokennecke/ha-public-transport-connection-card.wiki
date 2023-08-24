@@ -27,6 +27,8 @@ attributes:
   next_arrival_time: next_on
 ```
 
+![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-custom-components/main/components/public-transport/connection.card.png)
+
 #### Configuration Reference
 | key | | required | type (or of attribute value) | description |
 |---|---|---|---|---|
