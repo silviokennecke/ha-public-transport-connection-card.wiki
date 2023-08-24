@@ -1,0 +1,49 @@
+## Cards
+
+### Public Transport Connection
+
+This card allows you to display the next two upcoming public transport connections offered by a sensor.
+
+Initially, I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) integration. This means that you configure the sensor, and the attribute names the sensor exposes and should be used for the card.
+
+#### Sample Config
+
+```yaml
+type: custom:public-transport-connection-card
+title: Nächste Bahn
+entity: sensor.hamburg_hbf_to_berlin_hbf
+departure_station: Hamburg Hbf
+arrival_station: Berlin Hbf
+attributes:
+  description: products
+  departure_time: departure
+  departure_delay: delay
+  arrival_time: arrival
+  arrival_delay: delay_arrival
+  next_departure_time: next
+  next_arrival_time: next_on
+```
+
+#### Configuration Reference
+| key | | required | type (of attribute) | description |
+|---|---|---|---|---|
+| title | | N | `string` | a title that is shown in the card |
+| entity | | Y | `string` | entity id of the sensor providing the next connection |
+| departure_station | | N | `string` | a static name of the departure station |
+| arrival_station | | N | `string` | a static name of the arrival station |
+| tap_action | | N | [`Action`](https://www.home-assistant.io/dashboards/actions/) | an action to be executed when the card is tapped (default: more-info) |
+| attributes | | Y | `object` | contains attribute names of the configured entity, with more information about the connections |
+| | description | N | `string` | a description for the connection; might contain information about the train number or train type; for `ha-deutschebahn` the suggested value is `products` |
+| | departure_time | Y | `string\|time` | the departure time of the current connection |
+| | departure_delay | N | `number` | the current departure delay of the current connection |
+| | departure_station | N | `string` | the departure station name of the current connection |
+| | arrival_time | Y | `string\|time` | the arrival time of the current connection |
+| | arrival_delay | N | `number` | the current arrival delay of the current connection |
+| | arrival_station | N | `string` | the arrival station name of the current connection |
+| | next_description | N | `string` | a description for the next upcoming connection; might contain information about the train number or train type; for `ha-deutschebahn` the suggested value is `products` |
+| | next_departure_time | N | `string\|time` | the departure time of the next upcoming connection |
+| | next_departure_delay | N | `number` | the current departure delay of the next upcoming connection |
+| | next_departure_station | N | `string` | the departure station name of the next upcoming connection |
+| | next_arrival_time | N | `string\|time` | the arrival time of the next upcoming connection |
+| | next_arrival_delay | N | `number` | the current arrival delay of the next upcoming connection |
+| | next_arrival_station | N | `string` | the arrival station name of the next upcoming connection |
