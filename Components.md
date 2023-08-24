@@ -28,7 +28,7 @@ attributes:
 ```
 
 #### Configuration Reference
-| key | | required | type (of attribute) | description |
+| key | | required | type (or of attribute value) | description |
 |---|---|---|---|---|
 | title | | N | `string` | a title that is shown in the card |
 | entity | | Y | `string` | entity id of the sensor providing the next connection |
