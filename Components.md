@@ -6,6 +6,8 @@ This card allows you to display the next two upcoming public transport connectio
 
 Initially, I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) integration. This means that you configure the sensor, and the attribute names the sensor exposes and should be used for the card.
 
+![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-custom-components/main/components/public-transport/connection.card.png)
+
 #### Code
 [public-transport/connection.card.js](/silviokennecke/ha-custom-components/blob/main/components/public-transport/connection.card.js)
 
@@ -26,8 +28,6 @@ attributes:
   next_departure_time: next
   next_arrival_time: next_on
 ```
-
-![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-custom-components/main/components/public-transport/connection.card.png)
 
 #### Configuration Reference
 | key | | required | type (or of attribute value) | description |
