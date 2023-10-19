@@ -16,6 +16,7 @@ Initially, I designed this card to work with sensors provided by the [FaserF/ha-
 ```yaml
 type: custom:public-transport-connection-card
 title: Nächste Bahn
+theme: deutsche-bahn
 entity: sensor.hamburg_hbf_to_berlin_hbf
 departure_station: Hamburg Hbf
 arrival_station: Berlin Hbf
@@ -33,6 +34,7 @@ attributes:
 | key | | required | type (or of attribute value) | description |
 |---|---|---|---|---|
 | title | | N | `string` | a title that is shown in the card |
+| theme | | N | `string` | the theme to use; currently supported: `deutsche-bahn`, `homeassistant` |
 | entity | | Y | `string` | entity id of the sensor providing the next connection |
 | departure_station | | N | `string` | a static name of the departure station |
 | arrival_station | | N | `string` | a static name of the arrival station |
