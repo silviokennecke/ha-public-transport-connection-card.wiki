@@ -26,8 +26,8 @@ attributes:
   departure_delay: delay
   arrival_time: arrival
   arrival_delay: delay_arrival
-  next_departure_time: next
-  next_arrival_time: next_on
+  next_departure_time: next_1
+  next_arrival_time: next_1_arrival
 ```
 
 #### Configuration Reference
