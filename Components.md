@@ -4,7 +4,7 @@
 
 This card allows you to display the next two upcoming public transport connections offered by a sensor.
 
-I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) and [akloeckner/hacs-hafas](https://github.com/akloeckner/hacs-hafas) integration. This means that you configure the sensor and the attribute names the sensor exposes and should be used for the card.
+I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) and [akloeckner/hacs-hafas](https://github.com/akloeckner/hacs-hafas) integration. As this card should also be able to work with similar integrations, not explicitly tested, you need to configure the correct attribute name, exposed by your sensor. In case you use one of the suggested integrations, the default configuration should already contain the correct attribute names.
 
 ![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-custom-components/main/components/public-transport/connection.card.png)
 
