@@ -4,7 +4,7 @@
 
 This card allows you to display the next two upcoming public transport connections offered by a sensor.
 
-Initially, I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) integration. This means that you configure the sensor and the attribute names the sensor exposes and should be used for the card.
+Initially, I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) and [akloeckner/hacs-hafas](https://github.com/akloeckner/hacs-hafas) integration. This means that you configure the sensor and the attribute names the sensor exposes and should be used for the card.
 
 ![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-custom-components/main/components/public-transport/connection.card.png)
 
@@ -49,7 +49,7 @@ theme: deutsche-bahn
 entity: sensor.hamburg_hbf_to_berlin_hbf
 departure_station: Hamburg Hbf
 arrival_station: Berlin Hbf
-connections_attribute: departures
+connections_attribute: departures # for ha-deutschebahn: departures, for hacs-hafas: connections
 connection_properties:
   description: products
   departure_time: departure
@@ -58,6 +58,10 @@ connection_properties:
   arrival_delay: delay_arrival
 displayed_connections: 3
 ```
+
+##### Configuration via UI
+
+Alternatively you can configure the card directly via the UI provided by homeassistant. Please note that currently only sensors providing an array of connections are supported.
 
 #### Configuration Reference
 | key                   |                        | required                              | type (or of attribute value)                                  | description                                                                                                                                                             |
