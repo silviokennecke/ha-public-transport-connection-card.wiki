@@ -1,17 +1,13 @@
-## Cards
-
-### Public Transport Connection
-
 This card allows you to display the next two upcoming public transport connections offered by a sensor.
 
 I designed this card to work with sensors provided by the [FaserF/ha-deutschebahn](https://github.com/FaserF/ha-deutschebahn) and [akloeckner/hacs-hafas](https://github.com/akloeckner/hacs-hafas) integration. As this card should also be able to work with similar integrations, not explicitly tested, you need to configure the correct attribute and property names, exposed by your sensor. In case you use one of the suggested integrations, the default configuration should already contain the correct values.
 
 ![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-public-transport-connection-card/main/docs/connection.card.png)
 
-#### Code
+## Code
 [connection.card.js](/silviokennecke/ha-public-transport-connection-card/blob/main/src/connection.card.js)
 
-#### Sample Config
+## Sample Config
 
 The card supports two different ways of retrieving the connections from a sensor:
 
@@ -20,7 +16,7 @@ The card supports two different ways of retrieving the connections from a sensor
 
 The following samples show how to configure the card for each of the two cases.
 
-##### Separate attributes per connection
+### Separate attributes per connection
 
 ```yaml
 type: custom:public-transport-connection-card
@@ -40,7 +36,7 @@ attributes:
 ```
 
 
-##### Array of connections in one attribute
+### Array of connections in one attribute
 
 ```yaml
 type: custom:public-transport-connection-card
@@ -59,11 +55,11 @@ connection_properties:
 displayed_connections: 3
 ```
 
-##### Configuration via UI
+### Configuration via UI
 
 Alternatively you can configure the card directly via the UI provided by homeassistant. Please note that currently only sensors providing an array of connections are supported.
 
-#### Configuration Reference
+## Configuration Reference
 | key                   |                        | required                              | type (or of attribute value)                                  | description                                                                                                                                                             |
 |-----------------------|------------------------|---------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | title                 |                        | N                                     | `string`                                                      | a title that is shown in the card                                                                                                                                       |
