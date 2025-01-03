@@ -4,9 +4,6 @@ I designed this card to work with sensors provided by the [FaserF/ha-deutschebah
 
 ![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-public-transport-connection-card/main/docs/connection.card.png)
 
-## Code
-[connection.card.js](/silviokennecke/ha-public-transport-connection-card/blob/main/src/connection.card.js)
-
 ## Sample Config
 
 The card supports two different ways of retrieving the connections from a sensor:
