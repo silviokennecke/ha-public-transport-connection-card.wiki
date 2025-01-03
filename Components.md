@@ -9,7 +9,7 @@ I designed this card to work with sensors provided by the [FaserF/ha-deutschebah
 ![screenshot of sample configuration](https://raw.githubusercontent.com/silviokennecke/ha-public-transport-connection-card/main/docs/connection.card.png)
 
 #### Code
-[public-transport/connection.card.js](/silviokennecke/ha-public-transport-connection-card/blob/main/connection.card.js)
+[connection.card.js](/silviokennecke/ha-public-transport-connection-card/blob/main/src/connection.card.js)
 
 #### Sample Config
 
