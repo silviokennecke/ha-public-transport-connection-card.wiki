@@ -18,7 +18,7 @@ Both cards support configuration using the Home Assistant UI.
 ### Sample Config
 
 ```yaml
-type: custom:public-transport-connection-card
+type: custom:public-transport-connections-card
 title: Nächste Bahn
 theme: deutsche-bahn
 entity: sensor.hamburg_hbf_to_berlin_hbf
@@ -60,7 +60,7 @@ displayed_connections: 3
 ### Sample Config
 
 ```yaml
-type: custom:public-transport-connection-card
+type: custom:public-transport-connections-attributes-card
 title: Nächste Bahn
 theme: deutsche-bahn
 entity: sensor.hamburg_hbf_to_berlin_hbf
